@@ -1,0 +1,131 @@
+bbody {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    background-color: white;
+    padding: 10px 20px;
+    overflow: hidden;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    height: 30px;
+    float: left;
+}
+
+.search {
+    width: 45%;
+    padding: 6px;
+    margin-left: 120px;
+}
+
+.profile {
+    height: 30px;
+    border-radius: 50%;
+    float: right;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+    width: 160px;
+    background-color: white;
+    padding-top: 20px;
+    float: left;
+    min-height: 100vh;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar p {
+    padding: 12px 20px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.sidebar p:hover {
+    background-color: #eeeeee;
+}
+
+/* ================= VIDEOS ================= */
+
+.videos {
+    margin-left: 180px;
+    padding: 20px;
+}
+
+.card {
+    width: 30%;
+    background-color: white;
+    padding: 10px;
+    margin: 12px;
+    float: left;
+    box-shadow: 0 0 5px #ccc;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.card h3 {
+    font-size: 15px;
+    margin: 8px 0 4px 0;
+    color: black;
+}
+
+.card p {
+    font-size: 13px;
+    color: gray;
+    margin: 0;
+}
+
+.card small {
+    color: gray;
+}
+
+/* remove link underline */
+.card a {
+    text-decoration: none;
+}
+
+/* hover effect */
+.card img:hover {
+    opacity: 0.85;
+}
+
+/* clear floats */
+.videos::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media screen and (max-width: 768px) {
+
+    .search {
+        width: 60%;
+        margin-left: 20px;
+    }
+
+    .sidebar {
+        width: 100%;
+        float: none;
+        min-height: auto;
+    }
+
+    .videos {
+        margin-left: 0;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
